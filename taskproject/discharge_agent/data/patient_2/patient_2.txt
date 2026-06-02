@@ -1,0 +1,6 @@
+DIAGNOSIS: Acute abdominal pain
+ER OBSERVATION CHART: Patient arrived with severe pain, vital signs stable.
+NURSING DOCUMENTATION: Ongoing monitoring of pain levels and fluids.
+CLINICAL PATHOLOGY REPORT: Blood work pending.
+USG ABDOMEN: Scan ordered to evaluate abdominal findings.
+DRUG CHART: Patient prescribed analgesics and intravenous fluids.

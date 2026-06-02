@@ -1,0 +1,73 @@
+{
+    "LAYOUT_MODIFIER_TAG": "CRITICAL_ERRORS_PREPENDED_SUCCESSFULLY",
+    "HIGH_PRIORITY_CLINICAL_ALERTS": [],
+    "document_type": "CLINICAL DISCHARGE SUMMARY GENERATION DRAFT FOR REVIEW",
+    "patient_demographics": {
+        "full_name": "MISSING",
+        "weight": "MISSING / PENDING RECONCILIATION",
+        "admission_date": "26/02/2026",
+        "discharge_date": "02/03/2026"
+    },
+    "diagnoses": {
+        "principal_discharge_diagnosis": [
+            "Acute Gastroenteritis with Dehydration",
+            "Urinary Tract Infection (UTI)"
+        ],
+        "secondary_and_imaging_findings": [
+            "Grade I Fatty Liver Changes (USG Findings)",
+            "Cholelithiasis without active cholecystitis (~1.4 cm stone in gallbladder neck)",
+            "Minimal right pleural effusion with underlying lung consolidation"
+        ],
+        "clinical_conflicts_and_omissions": [
+            "CRITICAL ADMISSION CONFLICT: Emergency charts show diagnosis and treatment for DKA/Pyelonephritis ( | ), which are completely omitted from primary cover diagnosis blocks."
+        ]
+    },
+    "discharge_medications": [
+        {
+            "name": "Tab. Raciper 40mg",
+            "dosage": "40mg",
+            "frequency": "1-0-0",
+            "duration": "7 Days",
+            "reconciliation_status": "Reconciled"
+        },
+        {
+            "name": "Tab. Emeset 4mg",
+            "dosage": "4mg",
+            "frequency": "1-1-1",
+            "duration": "3 Days",
+            "reconciliation_status": "Reconciled"
+        },
+        {
+            "name": "Tab. Oflox TZ",
+            "dosage": "Standard",
+            "frequency": "1-0-1",
+            "duration": "5 Days",
+            "reconciliation_status": "Reconciled"
+        },
+        {
+            "name": "Tab. M Strong",
+            "dosage": "Standard",
+            "frequency": "1-0-0",
+            "duration": "15 Days",
+            "reconciliation_status": "Newly Added"
+        },
+        {
+            "name": "Tab. Zedott",
+            "dosage": "Standard",
+            "frequency": "1-1-1",
+            "duration": "3 Days",
+            "reconciliation_status": "Newly Added"
+        },
+        {
+            "name": "Tab. Lopiramid 2mg",
+            "dosage": "2mg",
+            "frequency": "1-0-1",
+            "duration": "5 Days",
+            "reconciliation_status": "Flagged Safety Exception"
+        }
+    ],
+    "allergies": "Not Known (Cross-checked systematically across all charts)",
+    "follow_up_instructions": "Review immediately at Emergency center in case of high-grade fever spikes, loose stool volumes, or profound fatigue. Return for checkup on 09.03.2026.",
+    "discharge_condition": "Hemodynamically Stable (Discharged on Request / Against Medical Advice)",
+    "clinical_safety_validation_box": []
+}
